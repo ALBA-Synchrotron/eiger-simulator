@@ -30,6 +30,18 @@ If you need the client library, you need in addition:
 $ pip install -e eiger-simulator[client]
 ```
 
+From the repository in a Conda environment
+
+```bash
+$ conda activate [conda_env_name]
+
+$ cd [path_to_the_repo_folder]
+
+$ python -m pip install -e '.[client]'
+
+$ eiger-simulator --help
+```
+
 ## Usage
 
 Run simulator with:
