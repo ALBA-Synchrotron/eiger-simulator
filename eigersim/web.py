@@ -306,12 +306,12 @@ def version():
 
 # CONFIG task -----------------------------------------------------------------
 
-@app.get('/detector/api/{version}/config/{param}')
+@app.get('/detector/api/{version}/config/{param:path}')
 def detector_config(version: Version, param: str):
     return app.detector.config[param]
 
 
-@app.put('/detector/api/{version}/config/{param}')
+@app.put('/detector/api/{version}/config/{param:path}')
 def detector_config_put(version: Version, param: str, body=Body(...)) -> List[str]:
     app.detector.config[param]['value'] = body['value']
     return ["bit_depth_image", "count_time",
