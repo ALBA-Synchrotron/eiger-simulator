@@ -147,7 +147,7 @@ class Detector:
                 frame_info = {
                     'encoding': encoding,
                     'shape': [x, y],
-                    'type': 'uint16',
+                    'type': 'uint32',
                     'size': len(frame)
                 }
                 frames.append((zmq.Frame(frame), frame, frame_info))
